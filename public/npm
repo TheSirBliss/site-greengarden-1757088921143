@@ -1,0 +1,1 @@
+install next react react-dom @types/node @types/react @types/react-dom autoprefixer postcss tailwindcss typescript eslint eslint-config-next
